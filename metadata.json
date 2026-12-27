@@ -1,0 +1,6 @@
+{
+  "name": "DEGO CHIT",
+  "description": "Offline-first Tamil and English Chit Fund & Financial Collection Management System with PIN security, automatic calculations, PDF/Excel reports, SMS reminders, monthly account locks, and local backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
