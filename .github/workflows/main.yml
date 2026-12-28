@@ -26,6 +26,17 @@ jobs:
         with:
           channel: stable
 
+      - name: Create Flutter project if not exists
+        run: |
+          if [ ! -f "pubspec.yaml" ]; then
+            echo "No Flutter project found, creating new one..."
+            flutter create --org com.dego --project-name dego_chit temp_app
+            cp -r temp_app/* .
+            cp -r temp_app/.* . 2>/dev/null || true
+            rm -rf temp_app
+          fi
+          ls -la
+
       - name: Install dependencies
         run: flutter pub get
 
@@ -37,4 +48,3 @@ jobs:
         with:
           name: DEGO-CHIT-APK
           path: build/app/outputs/flutter-apk/app-release.apk
-          
